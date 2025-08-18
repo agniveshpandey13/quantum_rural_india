@@ -21,7 +21,7 @@ Upload supply chain data, run optimization, and visualize **before vs after** sc
 uploaded_file = st.file_uploader("📂 Upload CSV file (name, lat, lon, demand, supply, cost)", type=["csv"])
 
 if uploaded_file:
-    df = pd.read_csv("C:\Users\dell\Desktop\model-rural\villages_supply_chain.csv")
+    df = pd.read_csv(r"C:\Users\dell\Desktop\model-rural\villages_supply_chain.csv")
     st.subheader("📊 Data Preview")
     st.dataframe(df)
 
@@ -94,4 +94,5 @@ if uploaded_file:
 
 else:
     st.info("⬆ Please upload your CSV to start.")
+
 
